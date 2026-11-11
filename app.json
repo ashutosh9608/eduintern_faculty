@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Faculty EdIntern",
+    "slug": "faculty_edintern",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/public/logo.png",
+    "scheme": "facultyedintern",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/public/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2563EB"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eduintern.faculty"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/public/logo.png",
+        "backgroundColor": "#2563EB"
+      },
+      "package": "com.eduintern.faculty"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/public/logo.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
